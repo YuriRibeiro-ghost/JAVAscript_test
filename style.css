@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: antiquewhite;
+    color: black;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: rgb(49, 13, 8);
+    padding: 20px;
+}
+
+h1,h2,h3 {
+    margin: 10px 0;
+}
+
+button {
+    padding: 12px 20px;
+    border:none;
+    border-radius: 6px;
+    background-color: antiquewhite;
+    color: aliceblue;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+    margin: 20px 0;
+}
+
+
+.armas ul {
+    list-style: none;
+    padding: 0;
+}
